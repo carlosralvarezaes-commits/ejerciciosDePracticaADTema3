@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+        <!-- Conexión a la base de datos -->
+        <property
+            name="jakarta.persistence.jdbc.url">jdbc:mysql://localhost:3306/ejemplohibernate</property>
+        <property name="jakarta.persistence.jdbc.user">root</property>
+        <property name="jakarta.persistence.jdbc.password">root</property>
+        <!-- Comprueba al arrancar que las entidades coinciden con las tablas -->
+        <property name="hibernate.hbm2ddl.auto">none</property>
+        <!-- Muestra por consola el SQL generado -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <!-- Clases persistentes (se añaden a medida que se crean) -->
+        
+    </session-factory>
+</hibernate-configuration>

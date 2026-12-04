@@ -1,0 +1,4 @@
+dam\accesodatos\modelo\entidades\Sede.class
+dam\accesodatos\vista\PruebaHibernate.class
+dam\accesodatos\datos\configuracion\HibernateUtil.class
+dam\accesodatos\ejemplohibernate\Ejemplohibernate.class
